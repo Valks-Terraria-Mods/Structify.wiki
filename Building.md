@@ -1,4 +1,4 @@
-The [Dragon Lens Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2939737748) allows you to obtain any item in the game. We are specifically looking for items from the [Structure Helper Mod](https://steamcommunity.com/workshop/filedetails/?id=2790924965). Once you have Dragon Lens installed, open up the Item Spawner menu, click on filters, and select the Structure Helper [St] button.
+The [Dragon Lens Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2939737748) allows you to obtain any item in the game. We are specifically looking for items from the [Structure Helper Mod](https://steamcommunity.com/workshop/filedetails/?id=2790924965). Once you have Dragon Lens installed, open up the Item Spawner menu, click on Filter icon, and select the Structure Helper [St] button.
 
 ![DragonLens](https://github.com/user-attachments/assets/c5c92df7-a424-4e00-904a-87cc65fab75a)
 
