@@ -6,7 +6,15 @@ Clone `https://github.com/Valks-Terraria-Mods/Structify` to the location `Docume
 
 ![ClonePopup](https://github.com/user-attachments/assets/50721a6c-6f00-469f-8401-c650c5a5e2d2)
 
-Click on `Show in Explorer`
+Click on **New Branch**
+
+![image](https://github.com/user-attachments/assets/418413c4-487f-48c1-9620-90d76f823849)
+
+Give your branch a name and click **Create Branch**
+
+![image](https://github.com/user-attachments/assets/2496f70f-7a7b-41d9-a8d3-c7ca4b1aec01)
+
+Click on **Show in Explorer**
 
 ![Overview](https://github.com/user-attachments/assets/1fb1c4bf-ce86-4b7b-acb1-c45d17623e7c)
 
@@ -38,3 +46,20 @@ Click **Build + Reload**, then test to see if your new changes worked in-game.
 
 ![image](https://github.com/user-attachments/assets/c8e89800-3927-4630-9db3-1004be2018e0)
 
+If everything works then give your commit a name and click the blue **Commit x files to branch-name** button
+
+![image](https://github.com/user-attachments/assets/0db642c4-dca1-4649-a551-0371836a8315)
+
+Then click **Publish Branch**
+
+![image](https://github.com/user-attachments/assets/83e65fbb-40e0-4cdb-99d3-aa042da0d146)
+
+Then click **Create Pull Request**
+
+![image](https://github.com/user-attachments/assets/b418f6ae-1c43-43ee-8a7f-d005fa149277)
+
+Click **Create pull request** again
+
+![image](https://github.com/user-attachments/assets/544c7449-8555-49d7-9825-1408792003e3)
+
+And you're done! Props to you if this is your first time using GitHub. 😄 
