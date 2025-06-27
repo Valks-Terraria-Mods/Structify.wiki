@@ -29,6 +29,8 @@ There will be a new file called `SailBoat.shstruct` file in `Documents\My Games\
 
 ![FinalPreview](https://github.com/user-attachments/assets/7f5ea488-a5d4-4250-9e95-8ff38d5778b9)
 
+## And You're Done!
 Once you have the `.shstruct` file, you can upload it to the [discord](https://discord.gg/j8HQZZ76r8).
 
+## Optional
 If you want you can also read [How to Screenshot your Structure](https://github.com/Valks-Terraria-Mods/Structify/wiki/How-to-Screenshot-your-Structure) and [How to Create a Pull Request](https://github.com/Valks-Terraria-Mods/Structify/wiki/How-to-Create-a-Pull-Request).
