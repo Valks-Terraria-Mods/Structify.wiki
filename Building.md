@@ -1,5 +1,5 @@
 ## Getting Started
-The [Dragon Lens Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2939737748) will allow us to obtain the items we need from the [Structure Helper Mod](https://steamcommunity.com/workshop/filedetails/?id=2790924965). Structure Helper is a dependency of Structify so it will be installed already but you will have to manually get Dragon Lens. Once you have Dragon Lens, open up the Item Spawner menu, click on Filter icon, and select the Structure Helper [St] button.
+The [Dragon Lens Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2939737748) will allow us to obtain the items we need from the [Structure Helper Mod](https://steamcommunity.com/workshop/filedetails/?id=2790924965). Structure Helper is a dependency of Structify so it will be installed already but you will have to manually install Dragon Lens. Once you have Dragon Lens, open up the Item Spawner menu, click on Filter icon, and select the Structure Helper [St] button.
 
 ![DragonLens](https://github.com/user-attachments/assets/c5c92df7-a424-4e00-904a-87cc65fab75a)
 
