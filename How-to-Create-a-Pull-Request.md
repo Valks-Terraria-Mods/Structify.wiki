@@ -34,6 +34,8 @@ You can add yourself as a builder in `Structify\Utils\Builders.cs` and in `Struc
 
 ![image](https://github.com/user-attachments/assets/90db63b4-b497-493b-8d40-4985e05478e9)
 
+![image](https://github.com/user-attachments/assets/d2d7cfae-ab0d-45a5-93b9-7283c20c0def)
+
 Back in the game click on **Workshop**.
 
 ![image](https://github.com/user-attachments/assets/296cb178-08a2-4537-a3ef-8e54d6d035b7)
